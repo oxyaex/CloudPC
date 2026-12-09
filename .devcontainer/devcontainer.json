@@ -1,5 +1,5 @@
 {
-  "name": "PConCloud",
+  "name": "CloudPC",
   "service": "vm",
   "dockerComposeFile": "docker-compose.yml",
   "forwardPorts": [8006, 3389],
