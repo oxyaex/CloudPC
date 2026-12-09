@@ -1,0 +1,12 @@
+{
+  "name": "PConCloud",
+  "service": "vm",
+  "dockerComposeFile": "docker-compose.yml",
+  "forwardPorts": [8006, 3389],
+  "portsAttributes": {
+    "8006": { "label": "Bureau web", "onAutoForward": "openBrowserOnce" },
+    "3389": { "label": "RDP", "onAutoForward": "silent" }
+  },
+  "otherPortsAttributes": { "onAutoForward": "ignore" },
+  "initializeCommand": "docker system prune --all --force || true"
+}
