@@ -1,0 +1,29 @@
+services:
+  vm:
+    container_name: PConCloud
+    image: ghcr.io/dockur/windows
+    environment:
+      VERSION: "11"
+      LANGUAGE: "French"
+      REGION: "fr-FR"
+      KEYBOARD: "fr-FR"
+      USERNAME: "user"
+      PASSWORD: "ChangeMoi!2026"
+      CPU_CORES: "4"
+      RAM_SIZE: "6G"
+      DISK_SIZE: "25G"
+      DISK_MINIMUM: "1G"
+      DHCP: "Y"
+    devices:
+      - /dev/kvm
+      - /dev/net/tun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - "8006:8006"
+      - "3389:3389/tcp"
+      - "3389:3389/udp"
+    volumes:
+      - ./data:/storage
+    restart: on-failure
+    stop_grace_period: 2m
