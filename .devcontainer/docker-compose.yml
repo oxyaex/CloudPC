@@ -1,6 +1,6 @@
 services:
   vm:
-    container_name: PConCloud
+    container_name: CloudPC
     image: ghcr.io/dockur/windows
     environment:
       VERSION: "11"
@@ -8,7 +8,7 @@ services:
       REGION: "fr-FR"
       KEYBOARD: "fr-FR"
       USERNAME: "user"
-      PASSWORD: "ChangeMoi!2026"
+      PASSWORD: "motdepasse"
       CPU_CORES: "4"
       RAM_SIZE: "6G"
       DISK_SIZE: "25G"
